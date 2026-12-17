@@ -1,16 +1,16 @@
 {
-  "version": "1.32.0",
+  "version": "1.33.0",
   "description": "Zed Editor (Localized / 汉化版)",
   "homepage": "https://github.com/WenYin-Community/ZedG",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/WenYin-Community/ZedG/releases/download/v1.32.0/zedg-zh-cn-windows-x86_64-v1.32.0.zip",
-      "hash": "0e57e7d33ad57572ca3118c1044224b4bb176557f74f133eaa773a733c7fde5b"
+      "url": "https://github.com/WenYin-Community/ZedG/releases/download/v1.33.0/zedg-zh-cn-windows-x86_64-v1.33.0.zip",
+      "hash": "b5f2b2b45cc1c16d80bc6c8d4fc52afdd681cac3d33c5478debf12e90eb12312"
     },
     "arm64": {
-      "url": "https://github.com/WenYin-Community/ZedG/releases/download/v1.32.0/zedg-zh-cn-windows-aarch64-v1.32.0.zip",
-      "hash": "64e455130c3840ddde2ba378573dfa7a74276b830c6c22574283b296f5c4817f"
+      "url": "https://github.com/WenYin-Community/ZedG/releases/download/v1.33.0/zedg-zh-cn-windows-aarch64-v1.33.0.zip",
+      "hash": "b808fe7ec2bd56392b1439a848e406dd43f02f4d34424dde6043195a80965a3b"
     }
   },
   "bin": [
